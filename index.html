@@ -126,6 +126,11 @@ main:focus-visible,h1:focus-visible{outline:none}
 .ident .en{font:700 1rem/1.3 var(--en);margin-top:20px}
 .hub{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:56px;padding-block:48px 80px;align-items:start}
 .hub .ways{order:2}
+.final{background:var(--ink);color:var(--bg)}
+.final .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;padding-block:20px}
+.final p{font-size:.9375rem;opacity:.86}
+.final .btn{flex:none}
+[data-theme="dark"] .final{background:var(--sunk);color:var(--ink)}
 .open{border-bottom:1px solid var(--line);background:var(--surface)}
 .open li{display:flex;align-items:center;gap:16px;padding-block:14px}.open li+li{border-top:1px solid var(--line)}
 .open .btn{min-height:44px;padding-inline:16px}.open li>div{flex:1;min-width:0}
@@ -321,6 +326,7 @@ kbd{font:700 .8125rem/1 var(--en);background:var(--sunk);border:1px solid var(--
  .ident{order:-1;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;direction:rtl}
  .ident .big{font-size:5rem;direction:ltr}.ident .en{direction:ltr;text-align:left;margin:0;font-size:.9375rem;max-width:10em}
  .band .go{margin-top:18px}.band .go .seg{flex:1 1 100%}.band .btn.main{flex:1}
+ .final .btn{padding-inline:16px}
  .hub{padding-block:28px 40px;gap:40px}
  .topic{grid-template-columns:minmax(0,1fr) 20px;padding:14px 0}.topic .nm{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.topic .cells{grid-row:2;grid-column:1/-1}
  .cell{width:13px;height:13px}
@@ -817,6 +823,56 @@ grid(110,2,6,'Incident reporting','Classify each extract using the sample compan
 `)
 
 
+// Questions added after the original bank, from general knowledge of the topics in the final message.
+// They were not checked against the course book: see ACADEMIC-REVIEW.md before changing or relying on them.
+// Same rules as bank.js: the first option is the correct one, and rows are only ever added at the end.
+
+block(110,3,2,'Punctuation','',`
+Why does punctuation matter in a technical instruction?|It groups ideas so that readers take one clear meaning.~الترقيم يبيّن حدود الأفكار فلا تُفهم التعليمات بأكثر من معنى.|It makes a short document look longer.~طول المستند ليس هدف الترقيم.|It replaces the need for precise vocabulary.~الترقيم يكمل الكلمات الدقيقة ولا يغني عنها.|It allows the writer to skip proofreading.~المراجعة تبقى مطلوبة، والترقيم جزء منها.
+Which sentence says that all the sensors are faulty?|The sensors, which are faulty, must be replaced.~الفاصلتان تجعلان العبارة معلومة إضافية عن كل الحساسات.|The sensors that are faulty must be replaced.~العبارة بلا فواصل تحدد المعطلة منها فقط.|Any sensors that are faulty must be replaced.~كلمة Any مع التحديد تقصد المعطلة فقط.|Only the faulty sensors must be replaced.~كلمة Only تحصر الاستبدال في المعطلة.
+Which item should end with a full stop rather than a question mark?|She asked when the test would finish~سؤال غير مباشر داخل جملة خبرية، فينتهي بنقطة.|When will the test finish~سؤال مباشر يبدأ بأداة استفهام.|Has the test finished~سؤال مباشر تقدّم فيه الفعل المساعد.|Did the test finish on time~سؤال مباشر يبدأ بـ Did.
+Which mark can join two closely related independent clauses without a conjunction?|Semicolon~الفاصلة المنقوطة تربط جملتين مستقلتين متصلتين في المعنى.|Comma~الفاصلة وحدها بين جملتين مستقلتين خطأ يسمى comma splice.|Apostrophe~تدل على الملكية أو الاختصار.|Hyphen~تربط أجزاء كلمة مركبة، لا جملتين.
+Which sentence separates the items of a simple list correctly?|We checked the wiring, the fuse and the switch.~الفاصلة تفصل العنصرين الأولين، وتربط and العنصر الأخير.|We checked, the wiring the fuse and the switch.~فصلت الفاصلة الفعل عن مفعوله وبقيت العناصر بلا فصل.|We, checked the wiring the fuse and the switch.~فصلت الفاصلة الفاعل عن الفعل.|We checked the wiring the fuse, and, the switch.~لا فصل بين أول عنصرين، والفاصلة بعد and زائدة.
+Which sentence uses “its” or “it’s” correctly?|The pump lost its pressure.~تدل its على الملكية وتُكتب بلا علامة.|The pump lost it’s pressure.~تعني it’s عبارة it is أو it has، ولا تصلح للملكية.|The pump lost its’ pressure.~لا توجد في الإنجليزية صيغة its بعلامة في آخرها.|Its losing pressure again.~المقصود It is، فتلزم العلامة: It’s.
+Which phrase refers to one manual shared by several engineers?|The engineers’ manual~العلامة بعد s الجمع تعني أن المالكين أكثر من واحد.|The engineer’s manual~العلامة قبل s تعني مهندسًا واحدًا.|The engineers manual~تنقصها علامة الملكية.|The engineers manual’s~وُضعت العلامة على الدليل بدل المالكين.
+Which phrase uses a hyphen correctly before a noun?|a high-pressure valve~الشرطة تربط الكلمتين لأنهما معًا تصفان الصمام.|a high pressure-valve~ربطت الشرطة الاسم بجزء من وصفه فقط.|a-high pressure valve~لا تُربط أداة التنكير بما بعدها.|a high-pressure-valve~الشرطة الثانية زائدة لأن valve هو الاسم الموصوف.
+A writer gives a term in full, then shows its short form at first mention. Which marks normally enclose the short form?|Parentheses~يُكتب الاختصار بين قوسين، مثل Personal Protective Equipment (PPE).|Hyphens~تربط الشرطة أجزاء الكلمات ولا تحيط بالاختصار.|Apostrophes~تدل على الملكية أو الحروف المحذوفة.|Question marks~تختم الأسئلة المباشرة.
+Which marks show that a report repeats a client’s exact words?|Quotation marks~علامتا الاقتباس تبيّنان أن الكلام منقول بنصه.|Parentheses~الأقواس تضيف معلومة جانبية.|Semicolons~تفصل بين جمل مستقلة أو عناصر مركبة.|Hyphens~تربط أجزاء الكلمات المركبة.
+Which sentence punctuates “however” correctly between two independent clauses?|The test passed; however, one alarm failed.~فاصلة منقوطة قبل however وفاصلة بعدها.|The test passed, however one alarm failed.~الفاصلة قبلها لا تكفي للفصل بين جملتين مستقلتين.|The test passed however, one alarm failed.~لا يوجد فصل بين الجملة الأولى وكلمة however.|The test passed; however one, alarm failed.~الفاصلة في غير مكانها، فصلت one عن alarm.
+Which sentence contains a comma that should be removed?|The engineer in charge, signed the report.~الفاصلة فصلت الفاعل عن فعله signed.|After the test, the engineer signed the report.~الفاصلة صحيحة بعد عبارة افتتاحية.|The engineer signed the report, and the client approved it.~الفاصلة صحيحة قبل and بين جملتين مستقلتين.|Sara, the site engineer, signed the report.~الفاصلتان تحيطان بمعلومة إضافية عن Sara.
+Why should exclamation marks be rare in formal business letters?|They can make a professional message sound emotional.~الخطاب الرسمي يعتمد على نبرة هادئة وموضوعية.|They turn every statement into a question.~علامة الاستفهام هي التي تختم السؤال.|They show that a word has been shortened.~هذه وظيفة apostrophe أو النقطة.|They remove the need for a closing line.~خاتمة الخطاب لا علاقة لها بعلامة التعجب.
+Which item is a run-on sentence?|The motor overheated the team stopped the test.~جملتان مستقلتان بلا ترقيم أو أداة ربط بينهما.|The motor overheated, so the team stopped the test.~ربطت so الجملتين مع فاصلة قبلها.|The motor overheated. The team stopped the test.~فصلت النقطة بين الجملتين.|When the motor overheated, the team stopped the test.~جملة تابعة ثم فاصلة ثم جملة رئيسية.
+`)
+
+block(110,3,3,'Complaint letters and letterhead','',`
+What is the main purpose of a complaint letter?|To report a problem and request a suitable solution~يوضح الخطاب المشكلة ويطلب معالجتها.|To introduce a company to possible partners~هذا هدف letter of introduction.|To confirm the final terms of a contract~هذا هدف letter of agreement.|To apply for an advertised position~هذا هدف cover letter.
+Which tone is most suitable for a complaint letter?|Firm but polite~الحزم مع الأدب يوصل المشكلة ويشجع على حلها.|Angry and threatening~الغضب يصرف القارئ عن المشكلة نفسها.|Casual and humorous~المزاح يقلل من جدية الطلب.|Vague and indirect~الغموض يصعّب معرفة المطلوب.
+Which opening is best for a complaint letter?|I am writing to complain about a faulty pump delivered on 3 May.~يحدد سبب الكتابة والمنتج والتاريخ من أول جملة.|Your company is the worst I have ever dealt with.~هجوم عام لا يذكر مشكلة محددة.|Something has gone wrong with your products again.~لا يحدد المنتج ولا المشكلة.|I have always enjoyed reading about your new products.~لا يبيّن أن الخطاب شكوى.
+Which details best help a supplier trace a faulty order?|The order number, delivery date and product model~هذه البيانات تقود مباشرة إلى سجل الطلب.|The names of several competing suppliers~لا تفيد في العثور على الطلب.|The writer’s general opinion of the industry~رأي عام لا يحدد الطلب.|The number of employees in the writer’s company~معلومة لا صلة لها بالمشكلة.
+Which sentence makes a clear and reasonable request?|Please replace the damaged panel by 20 June.~تحدد الإجراء المطلوب وموعده.|Please do something about this situation.~لا تبيّن الإجراء المطلوب.|We expect every future product to be free.~طلب مبالغ فيه لا يناسب المشكلة.|You should know what we want by now.~تترك القارئ يخمّن المطلوب.
+What should normally accompany a complaint about goods damaged in delivery?|Copies of the receipt and photographs of the damage~النسخ والصور تدعم الشكوى ويبقى الأصل مع الكاتب.|The only original receipt, without keeping a copy~قد يضيع الأصل فيفقد الكاتب إثباته.|The writer’s résumé and references~تخص التقديم على الوظائف.|A blank order form for new goods~لا يثبت الضرر.
+Which order suits the body of a complaint letter?|State the problem, give the details, request a solution~يفهم القارئ المشكلة ثم أدلتها ثم المطلوب منه.|Request a job, list qualifications, attach a résumé~هذا ترتيب يناسب خطاب التقديم.|Apologize, offer compensation, promise prevention~هذا ترتيب خطاب الاعتذار من الشركة.|Criticize the staff, repeat the criticism, end the letter~لا توجد تفاصيل ولا طلب واضح.
+Which sentence describes a problem objectively?|Two of the ten valves arrived cracked.~تذكر حقيقة محددة يمكن التحقق منها.|Your valves are always terrible.~حكم عام ومبالغة.|Nobody in your factory cares about quality.~اتهام لا يمكن إثباته.|This was the worst delivery in history.~مبالغة لا تصف الضرر.
+Which revision makes “You people ruined our project!” suitable for a complaint letter?|The late delivery stopped our work for two days.~تذكر السبب وأثره بلا هجوم شخصي.|You people badly damaged our project.~بقي الاتهام الشخصي كما هو.|Our project is ruined, thanks to you.~سخرية ولوم بلا معلومة محددة.|Why do you always ruin our projects?~سؤال اتهامي فيه تعميم.
+Which closing sentence best suits a complaint letter?|I look forward to your reply and a prompt solution.~خاتمة مهذبة تذكّر بالحل المنتظر.|Do not bother to reply to this letter.~تغلق باب الحل.|I will never forgive your company for this.~عاطفية ولا تطلب إجراءً.|Congratulations on your excellent service.~تناقض مضمون الشكوى.
+How does a complaint letter differ from an apology letter?|A complaint reports a problem; an apology accepts responsibility for it.~الشكوى من المتضرر، والاعتذار من الجهة المسؤولة.|A complaint accepts responsibility; an apology requests a refund.~الوظيفتان معكوستان.|A complaint offers a job; an apology rejects an applicant.~لا علاقة لأي منهما بالتوظيف هنا.|A complaint is signed; an apology must be anonymous.~خطاب الاعتذار الرسمي يحمل توقيع مرسله.
+A contractor receives forty tiles fewer than the invoice shows. Which letter should the contractor write?|Letter of complaint~توجد مشكلة في الطلب ويلزم طلب تصحيحها.|Letter of intent~يعبر عن رغبة أولية في التعاون.|Letter of introduction~يعرّف بالشركة أو بشخص.|Cover letter~يرافق السيرة الذاتية عند التقديم.
+Why should a complaint letter give a date for the requested action?|It shows when the writer expects a response.~الموعد يجعل الطلب واضحًا وتسهل متابعته.|It replaces the evidence of the problem.~الموعد لا يثبت وقوع المشكلة.|It proves that the supplier is guilty.~تحديد موعد ليس دليلًا على الخطأ.|It makes a description of the problem unnecessary.~وصف المشكلة يبقى أساس الخطاب.
+Who should normally receive a complaint letter first?|The person or department able to solve the problem~الوصول إلى الجهة المسؤولة يسرّع الحل.|Every employee in the supplier’s company~أغلبهم لا علاقة لهم بالمشكلة.|A competitor of the supplier~المنافس لا يملك معالجة الطلب.|The writer’s own customers~ليسوا مسؤولين عن خطأ المورّد.
+What is a letterhead?|The printed heading that identifies the sending organization~ترويسة الخطاب التي تعرّف بالجهة المرسلة.|The first sentence in the body of the letter~هذه الجملة الافتتاحية للمتن.|The name and address of the recipient~هذا يسمى inside address.|The handwritten signature of the manager~التوقيع يأتي في آخر الخطاب.
+Which information normally appears in a company letterhead?|The company’s name, logo and contact details~هذه بيانات الجهة المرسلة.|The recipient’s name and job title~تُكتب ضمن بيانات المستلم.|The greeting and the closing phrase~تتغير مع كل خطاب وليست من الترويسة.|A list of the enclosed documents~تُذكر المرفقات في آخر الخطاب.
+Where does a letterhead normally appear?|At the top of the first page~الترويسة أول ما يراه القارئ.|Directly below the signature~هذا مكان ملاحظات مثل Enc. وcc.|Between the greeting and the body~يأتي المتن بعد التحية مباشرة.|In the middle of the last paragraph~الفقرات مخصصة لمضمون الخطاب.
+Why do companies use letterhead for formal correspondence?|It gives an official appearance and shows who sent the letter.~الترويسة تعرّف بالمرسل وتعطي الخطاب طابعًا رسميًا.|It guarantees that the reader will accept the request.~القبول يعتمد على مضمون الخطاب.|It keeps the contents of the letter secret.~الترويسة لا تحمي المحتوى.|It removes the need for a clear message.~وضوح الرسالة مطلوب دائمًا.
+A person writes a formal letter on plain paper without a letterhead. What should be added at the top?|The sender’s address~يعوّض عنوان المرسل غياب الترويسة.|The sender’s signature~مكان التوقيع بعد الخاتمة.|The enclosure notation~مكانها في آخر الخطاب.|The complimentary close~تأتي بعد المتن.
+Which part normally comes after the letterhead and before the recipient’s address?|The date~يُكتب التاريخ بعد الترويسة وقبل بيانات المستلم.|The signature~يأتي بعد الخاتمة.|The body~يأتي بعد التحية.|The complimentary close~تأتي بعد المتن.
+What is the inside address in a business letter?|The name and address of the recipient~يُكتب داخل الخطاب قبل التحية.|The printed name and logo of the sender~هذه الترويسة letterhead.|The website of the delivery company~ليس من أجزاء الخطاب.|The place where the letter was printed~مكان الطباعة لا يُذكر.
+What is the difference between the letterhead and the inside address?|The letterhead identifies the sender; the inside address identifies the recipient.~الترويسة للمرسل، والعنوان الداخلي للمستلم.|The letterhead identifies the recipient; the inside address identifies the sender.~الوظيفتان معكوستان.|Both of them identify the person receiving the letter.~الترويسة تعرّف بالمرسل.|Both of them appear after the writer’s signature.~كلاهما يأتي قبل التحية.
+Which salutation suits a formal letter when the recipient’s name is unknown?|Dear Sir or Madam,~تحية رسمية تُستخدم عند عدم معرفة الاسم.|Hi there,~تحية غير رسمية.|Dear friend,~تناسب رسالة شخصية.|Yours faithfully,~هذه خاتمة وليست تحية.
+Which sequence is correct for the opening parts of a business letter?|Letterhead, date, inside address, salutation~المرسل ثم التاريخ ثم المستلم ثم التحية.|Salutation, letterhead, date, inside address~التحية تأتي قبل المتن مباشرة، لا في البداية.|Inside address, salutation, date, letterhead~الترويسة تكون في أعلى الصفحة.|Date, salutation, letterhead, inside address~التحية تأتي بعد بيانات المستلم.
+Which part of a business letter explains its purpose and gives the details?|The body~المتن يحمل الغرض والتفاصيل والطلب.|The letterhead~تعرّف بالجهة المرسلة.|The salutation~تحيي المستلم.|The signature block~يبيّن اسم المرسل ومنصبه.
+Which of the following is a complimentary close?|Yours faithfully,~خاتمة رسمية تسبق التوقيع.|Dear Sir,~هذه تحية افتتاحية.|Enc.~تشير إلى وجود مرفقات.|To whom it may concern,~تحية عامة في بداية الخطاب.
+`)
+
 /* ---------- Engine: question index, storage, selection, scoring. No DOM access. ---------- */
 const COURSES={
  109:{en:'Language and Communication',marks:40,topics:['فهم المقروء','العمل والمهارات','المقابلات والأقسام','إكمال النصوص','التوظيف والمؤتمرات','صح أو خطأ']},
@@ -860,12 +916,12 @@ function cleanSession(r){
  const ord={},ans={}
  for(const id of ids){
   const n=qs[id].options.length,o=list(r.ord?.[id])
-  ord[id]=o.length===n&&new Set(o).size===n&&o.every(x=>Number.isInteger(x)&&x>=0&&x<n)?o:qs[id].options.map((_,i)=>i)
+  ord[id]=o.length===n&&new Set(o).size===n&&o.every(x=>Number.isInteger(x)&&x>=0&&x<n)?o:orderOptions([id])[id]
   const a=r.ans?.[id];if(Number.isInteger(a)&&a>=0&&a<n)ans[id]=a
  }
  const exam=r.kind==='exam'
  return {id:String(r.id||'').replace(/[^\w-]/g,'')||'s'+num(r.at)+Math.random().toString(36).slice(2,6),c,kind:exam?'exam':'practice',src:SOURCES[r.src]?r.src:'fresh',
-  form:[0,1,2].includes(r.form)?r.form:null,half:!!r.half,topics:list(r.topics).filter(t=>COURSES[c].topics[t]),size:num(r.size,ids.length),defer:exam||!!r.defer,timed:!!r.timed,
+  form:[0,1,2].includes(r.form)||r.form===FINAL_FORM&&c===FINAL.c?r.form:null,half:!!r.half,topics:list(r.topics).filter(t=>COURSES[c].topics[t]),size:num(r.size,ids.length),defer:exam||!!r.defer,timed:!!r.timed,
   ids,ord,ans,flags:list(r.flags).filter(id=>ids.includes(id)),seen:list(r.seen).filter(id=>ids.includes(id)),i:Math.min(Math.max(0,num(r.i)|0),ids.length-1),
   at:num(r.at),used:Math.max(0,num(r.used)),left:Number.isFinite(r.left)?Math.max(0,r.left):null,end:num(r.end),expired:!!r.expired}
 }
@@ -1042,6 +1098,21 @@ function drawExam(c,form,half=false){
  })
 }
 
+/* Final simulator: 60 questions spread over the announced topics, 20 from the other recurring concepts. */
+const FINAL_FORM=3, isFinal=r=>r.kind==='exam'&&r.form===FINAL_FORM
+function drawFinal(){
+ const buckets=FINAL.topics.map(t=>({cap:t.ids.length,weight:1})),k=allocate(FINAL.fromTopics,buckets)
+ const main=FINAL.topics.flatMap((t,i)=>leastRecent(t.ids.map(id=>qs[id])).slice(0,k[i]))
+ // Candidate-fit questions hang on long texts: use up one text before opening another, so there is less to read.
+ const rest=ALL.filter(q=>q.c===FINAL.c&&themes.has(q.id)&&!finalTopic.has(q.id)),long=rest.filter(q=>q.pass.length>LONG_TEXT)
+ const set=q=>q.f+'-'+q.sec,sets=shuffle([...new Set(long.map(set))]),used=s=>{const m=long.filter(q=>set(q)===s);return m.reduce((v,q)=>v+(stat(q.id).k||0),0)/m.length}
+ sets.sort((a,b)=>used(a)-used(b))
+ const queues=[...new Set(rest.map(q=>themes.get(q.id)))].map(t=>{const m=leastRecent(rest.filter(q=>themes.get(q.id)===t));return m[0].pass.length>LONG_TEXT?m.sort((a,b)=>sets.indexOf(set(a))-sets.indexOf(set(b))):m})
+ const n=allocate(FINAL.n-FINAL.fromTopics,queues.map(q=>({cap:q.length,weight:1})))
+ const extra=queues.flatMap((q,i)=>q.slice(0,n[i])),order=(a,b)=>finalGroup(a.id)-finalGroup(b.id)||a.sec-b.sec||a.f-b.f||a.i-b.i
+ return [...main,...extra].sort(order).map(q=>q.id)
+}
+
 /* ---------- Sessions ---------- */
 const EXAM_MINUTES=120
 const paceFor=(c,n)=>Math.max(5,Math.round(n*EXAM_MINUTES/COURSES[c].n))*MINUTE
@@ -1049,7 +1120,8 @@ function orderOptions(ids){
  const ord={},sets={}
  for(const id of ids){const q=qs[id],a=q.options.map((_,i)=>i)
   if(q.tf)ord[id]=q.options[0][0]==='True'?[0,1]:[1,0]
-  else if(q.grid){const b=sets[q.f+'-'+q.sec]??=shuffle(q.options.map(o=>o[0]));ord[id]=b.map(v=>q.options.findIndex(o=>o[0]===v))}
+  // One shared word bank keeps one order. Questions of a set can also offer different words, so the words are part of the key.
+  else if(q.grid){const words=q.options.map(o=>o[0]),b=sets[[q.f,q.sec,...[...words].sort()].join('|')]??=shuffle(words);ord[id]=b.map(v=>q.options.findIndex(o=>o[0]===v))}
   else ord[id]=shuffle(a)}
  return ord
 }
@@ -1080,12 +1152,12 @@ function resetCourse(c){for(const q of inScope(c))delete db.q[q.id];db.saved=db.
 
 const answered=r=>r.ids.filter(id=>r.ans[id]!=null).length
 const rightOf=r=>r.ids.filter(id=>r.ans[id]===0).length
-const worth=(r,id)=>r.kind==='exam'?qs[id].w:1
+const worth=(r,id)=>isFinal(r)?FINAL.mark:r.kind==='exam'?qs[id].w:1
 const maxOf=r=>r.ids.reduce((v,id)=>v+worth(r,id),0)
 const scoreOf=r=>r.ids.reduce((v,id)=>v+(r.ans[id]===0?worth(r,id):0),0)
 const percent=r=>Math.round(100*scoreOf(r)/maxOf(r))
-const byTopic=r=>COURSES[r.c].topics.map((name,sec)=>{const ids=r.ids.filter(id=>qs[id].sec===sec);return {sec,name,total:ids.length,right:ids.filter(id=>r.ans[id]===0).length}}).filter(t=>t.total)
-const previousExam=r=>r.kind!=='exam'?null:db.past.filter(x=>x.kind==='exam'&&x.c===r.c&&x.half===r.half&&x.end<r.end).sort((a,b)=>b.end-a.end)[0]||null
+const byTopic=r=>(isFinal(r)?FINAL_GROUPS:COURSES[r.c].topics).map((name,sec)=>{const ids=r.ids.filter(id=>(isFinal(r)?finalGroup(id):qs[id].sec)===sec);return {sec,name,total:ids.length,right:ids.filter(id=>r.ans[id]===0).length}}).filter(t=>t.total)
+const previousExam=r=>r.kind!=='exam'?null:db.past.filter(x=>x.kind==='exam'&&x.c===r.c&&x.half===r.half&&isFinal(x)===isFinal(r)&&x.end<r.end).sort((a,b)=>b.end-a.end)[0]||null
 
 // Curated by recurring concept, never by the student's answer rate.
 // The identifiers use the question bank's course / form / section / index.
@@ -1127,6 +1199,23 @@ topicCodes('email','110-1-4',[2,3,5])
 topicCodes('application','110-2-3',[0])
 topicCodes('cv','110-2-5',[0,1,2,3])
 
+// Final 481 simulator, NAJM 110 only. Topics come from the message students received about the final.
+// This only points at questions in bank.js and bank-extra.js.
+const span=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i)
+const FINAL={c:110,name:'محاكي فاينل 481',n:80,fromTopics:60,mark:.5,topics:[
+ ['أهمية الإنجليزية والتواصل التقني',{'0-1':[0,1,2,3,4],'1-1':[0,1,2,3,4]}],
+ ['مقولة أينشتاين: الشرح ببساطة',{'0-1':[5,6,7,8,9],'1-1':[5,6,7,8,9]}],
+ ['علامات الترقيم',{'0-2':[5,6,7],'1-2':[5,6],'3-2':span(0,13)}],
+ ['Business letters وأنواعها',{'0-2':[0,1,2,4],'0-3':[0,1,2,3,4],'1-3':[0,1,2,3,4],'2-3':[0,1,2]}],
+ ['Letterhead وأجزاء الخطاب',{'0-2':[8,9,10],'1-2':[8,9,10],'3-3':span(14,25)}],
+ ['Complaint letters',{'3-3':span(0,13)}],
+ ['الاختصارات',{'0-2':[11,12,13,14],'1-2':[11,12,13,14],'1-3':[6],'0-6':[1],'2-4':[1,2]}]
+].map(([name,sets])=>({name,ids:Object.entries(sets).flatMap(([g,l])=>l.map(i=>`110-${g}-${i}`))}))}
+const finalTopic=new Map
+FINAL.topics.forEach((t,k)=>t.ids.forEach(id=>{if(!qs[id]||finalTopic.has(id))throw Error('Bad final question '+id);finalTopic.set(id,k)}))
+const FINAL_GROUPS=[...FINAL.topics.map(t=>t.name),'أفكار متكررة']
+const finalGroup=id=>finalTopic.get(id)??FINAL.topics.length
+
 /* ---------- Interface. Screens are plain functions that return HTML; one listener handles every action. ---------- */
 const $=(s,el=document)=>el.querySelector(s), app=$('#app'), dlg=$('#dlg'), root=document.documentElement
 const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))
@@ -1147,7 +1236,7 @@ const minutes=n=>plural(n,'دقيقة','دقيقتان','دقائق','دقيقة
 const PART={errors:'من أخطائك',due:'للتثبيت',skip:'متروكة',fresh:'جديدة',repeat:'مكررة',again:'سبق أن حللتها',saved:'محفوظة'}
 const partsText=p=>Object.entries(p).map(([k,n])=>`${n} ${PART[k]}`).join('، ')
 const FORMS=['النموذج الأول','النموذج الثاني','نموذج متجدد']
-const nameOf=r=>r.kind==='exam'?`${r.half?'نصف اختبار':'اختبار كامل'}، ${FORMS[r.form]||''}`:SOURCES[r.src]+(r.topics.length===1?`، ${COURSES[r.c].topics[r.topics[0]]}`:'')
+const nameOf=r=>isFinal(r)?FINAL.name:r.kind==='exam'?`${r.half?'نصف اختبار':'اختبار كامل'}، ${FORMS[r.form]||''}`:SOURCES[r.src]+(r.topics.length===1?`، ${COURSES[r.c].topics[r.topics[0]]}`:'')
 const clock=ms=>{const s=Math.max(0,Math.ceil(ms/1000)),p=x=>String(x).padStart(2,'0');return (s>=3600?Math.floor(s/3600)+':':'')+p(Math.floor(s/60)%60)+':'+p(s%60)}
 const when=t=>new Date(t).toLocaleString('ar-SA-u-ca-gregory-nu-latn',{day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})
 const mark=x=>Number.isInteger(x)?x:x.toFixed(1)
@@ -1155,7 +1244,7 @@ const mark=x=>Number.isInteger(x)?x:x.toFixed(1)
 /* ---------- State ---------- */
 let storageOk=true
 try{db=load(localStorage)}catch{storageOk=false}
-let run=null, review=null, pane='both', showAll=false, form=null, exam=null, plan=null, shown=30, lastTick=0, lastSave=0
+let run=null, review=null, pane='both', showAll=false, form=null, exam=null, final=null, plan=null, shown=30, lastTick=0, lastSave=0
 function save(){lastSave=Date.now();try{localStorage.setItem(KEY,JSON.stringify(db))}catch{if(storageOk)toast('المتصفح يمنع الحفظ. تقدمك باقٍ حتى تغلق الصفحة فقط.');storageOk=false}}
 let toastId
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toastId);toastId=setTimeout(()=>t.classList.remove('on'),2800)}
@@ -1190,6 +1279,7 @@ function route(){
  if(!db.course)return chooser()
  if(a==='practice'){newForm(b);frame(practice(),'');}
  else if(a==='exam'){exam={form:2,half:false,timed:true,ids:null};frame(examPage(),'')}
+ else if(a==='final'&&db.course===FINAL.c){final={timed:true,ids:drawFinal()};frame(finalPage(),'')}
  else if(a==='review'){shown=30;frame(reviewPage(b),'review')}
  else if(a==='history')frame(historyPage(),'history')
  else frame(home(),'home')
@@ -1226,7 +1316,7 @@ function home(){
  const weak=p.weakSecs.map(s=>COURSES[c].topics[s])
  const row=(h,i,t,s,n)=>`<li><a class="row" href="#${h}">${icon(i)}<span class="t"><b>${t}</b><span class="sub">${s}</span></span>${n!=null?`<span class="n">${n}</span>`:''}${chev()}</a></li>`
  return `<section class="band"><div class="wrap">${band}<div class="ident"><div class="big" aria-hidden="true">${c}</div><div class="en">${COURSES[c].en}</div></div></div></section>
- ${cur?`<ul class="open"><li class="wrap"><div><b>جلسة مقترحة</b><div class="sub">${questions(plan.ids.length)}: ${partsText(plan.parts)}</div></div><button class="btn line" data-a="startPlan">ابدأ</button></li>${mine.slice(1).map(r=>`<li class="wrap"><div><b>${nameOf(r)}</b><div class="sub">${progressText(r)}</div></div><button class="ib" data-a="openMenu" data-v="${r.id}" aria-label="إنهاء أو حذف ${nameOf(r)}">${icon('close',20)}</button><a class="btn line" href="#s/${r.id}">تابع</a></li>`).join('')}</ul>`:''}
+ ${c===FINAL.c?finalStrip(mine.find(isFinal)):''}${cur?`<ul class="open"><li class="wrap"><div><b>جلسة مقترحة</b><div class="sub">${questions(plan.ids.length)}: ${partsText(plan.parts)}</div></div><button class="btn line" data-a="startPlan">ابدأ</button></li>${mine.slice(1).map(r=>`<li class="wrap"><div><b>${nameOf(r)}</b><div class="sub">${progressText(r)}</div></div><button class="ib" data-a="openMenu" data-v="${r.id}" aria-label="إنهاء أو حذف ${nameOf(r)}">${icon('close',20)}</button><a class="btn line" href="#s/${r.id}">تابع</a></li>`).join('')}</ul>`:''}
  <div class="wrap hub"><section class="ways" aria-labelledby="hw"><h2 id="hw">تدرّب بطريقتك</h2><ul class="rows">
  ${row('exam','exam','اختبار كامل',`${questions(COURSES[c].n)} من ${COURSES[c].marks} درجة`)}
  ${row('practice','tune','تدريب مخصص','اختر المواضيع والعدد ووقت التصحيح')}
@@ -1237,6 +1327,8 @@ function home(){
  <ul class="rows">${rep.map(t=>`<li><a class="topic" href="#practice/t${t.sec}"><span class="nm"><b>${t.name}</b><small>${t.answered?`${t.right} صحيحة من ${t.answered}`:questions(t.total)}</small></span><span class="cells" aria-hidden="true">${inScope(c,[t.sec]).map(q=>`<i class="cell ${level(q.id)}"></i>`).join('')}</span>${chev()}</a></li>`).join('')}</ul>
  <div class="legend">${[['new','لم تجب عنه'],['wrong','آخر إجابة خاطئة'],['once','صحيح مرة'],['solid','متقن: صحيح مرتين متتاليتين'],['skip','تركته بلا إجابة']].map(([k,t])=>`<span><i class="cell ${k}"></i>${t}</span>`).join('')}</div></section></div>`
 }
+
+function finalStrip(r){return `<section class="final" aria-labelledby="hf"><div class="wrap"><div><h2 id="hf">${FINAL.name}</h2><p>${questions(FINAL.n)} من المواضيع المحددة للفاينل والأفكار المتكررة</p></div><a class="btn main" href="#${r?'s/'+r.id:'final'}">${r?'تابع المحاكي':'افتح المحاكي'}</a></div></section>`}
 
 /* ---------- Custom practice ---------- */
 const INFO={fresh:'لا يتكرر أي سؤال حتى تنتهي كلها',mix:'سؤال مكرر من كل خمسة على الأكثر، من الأفكار المتكررة فقط',focus:'مفاهيم ظهرت في أكثر من نموذج، حتى لو سبق أن حللتها',weak:'من المواضيع التي تقل فيها إجاباتك الصحيحة عن 80%',errors:'كل سؤال كانت آخر إجابة لك عليه خاطئة',due:'حللتها صح من فترة، راجعها قبل أن تنساها',skip:'أسئلة عرضت عليك وتركتها بلا إجابة',saved:'أسئلة حفظتها بنفسك'}
@@ -1278,6 +1370,14 @@ function examPage(){
  <section><button class="switch" role="switch" data-k="exTimed" data-a="exTimed" aria-checked="${exam.timed}"><span class="t"><b>مؤقت ${minutes(mins)}</b><span class="sub">يتوقف إذا خرجت، ويكمل من مكانه عندما ترجع</span></span><span class="knob"></span></button></section>
  <section><h2>توزيع الدرجات</h2><table><thead><tr><th scope="col">القسم</th><th scope="col">الأسئلة</th><th scope="col">الدرجة</th></tr></thead><tbody>${rep.map(t=>`<tr><td>${t.name}</td><td>${t.n}</td><td>${mark(t.m)}</td></tr>`).join('')}</tbody><tfoot><tr><td>المجموع</td><td>${exam.ids.length}</td><td>${mark(total)}</td></tr></tfoot></table></section>
  </div><aside class="sum" aria-live="polite"><div><p class="big">${questions(exam.ids.length)}</p><p class="sub">${old?`${exam.ids.length-old} جديدة، ${old} سبق عرضها`:'كلها جديدة عليك'}</p></div><button class="btn main wide" data-k="start" data-a="startExam">ابدأ الاختبار</button></aside></div></div>`
+}
+function finalPage(){
+ const rep=FINAL_GROUPS.map((name,k)=>({name,n:final.ids.filter(id=>finalGroup(id)===k).length})),old=final.ids.filter(id=>stat(id).k).length
+ return `<div class="wrap page"><div class="head"><h1>${FINAL.name}</h1><p class="sub">${questions(FINAL.n)}، كلها اختيارات. محاكاة للتدريب، وليست أسئلة الفاينل نفسها.</p></div><div class="setup has"><div>
+ <section><h2>على ماذا يركز؟</h2><table><thead><tr><th scope="col">الموضوع</th><th scope="col">الأسئلة</th></tr></thead><tbody>${rep.map(t=>`<tr><td>${t.name}</td><td>${t.n}</td></tr>`).join('')}</tbody><tfoot><tr><td>المجموع</td><td>${final.ids.length}</td></tr></tfoot></table>
+ <p class="sub">الأفكار المتكررة هنا عن السيرة والتوظيف وملاءمة المرشح وأسلوب البريد.</p></section>
+ <section><button class="switch" role="switch" data-k="finTimed" data-a="finTimed" aria-checked="${final.timed}"><span class="t"><b>مؤقت ${minutes(EXAM_MINUTES)}</b><span class="sub">يتوقف إذا خرجت، ويكمل من مكانه عندما ترجع</span></span><span class="knob"></span></button></section>
+ </div><aside class="sum" aria-live="polite"><div><p class="big">${questions(final.ids.length)}</p><p class="sub">من ${COURSES[FINAL.c].marks} درجة، ${old?old===final.ids.length?'كلها سبق عرضها':`${final.ids.length-old} جديدة و${old} سبق عرضها`:'كلها جديدة عليك'}</p></div><button class="btn main wide" data-k="start" data-a="startFinal">ابدأ المحاكي</button></aside></div></div>`
 }
 function begin(c,cfg,ids){
  if(!ids.length)return
@@ -1323,7 +1423,7 @@ function options(q,id,chosen,rev,ord){
 }
 function questionBody(q,id,rev){
  const long=q.pass.length>LONG_TEXT,flagged=run.flags.includes(id),saved=db.saved.includes(id)
- return `<div class="qh"><span class="sub">${COURSES[q.c].topics[q.sec]}${run.kind==='exam'?`، ${q.w===1?'درجة':'نصف درجة'}`:''}</span>
+ return `<div class="qh"><span class="sub">${isFinal(run)?FINAL_GROUPS[finalGroup(id)]:COURSES[q.c].topics[q.sec]}${run.kind==='exam'?`، ${worth(run,id)===1?'درجة':'نصف درجة'}`:''}</span>
  ${review?'':`<button class="ib" data-k="flag" data-a="flag" aria-pressed="${flagged}" aria-label="علّم السؤال للرجوع إليه" title="علّم للرجوع إليه">${icon('flag')}</button>`}
  <button class="ib" data-k="save" data-a="save" data-v="${id}" aria-pressed="${saved}" aria-label="احفظ السؤال" title="احفظ السؤال">${icon('save')}</button></div>
  ${!long&&q.pass?`<p class="lead" lang="en">${e(q.pass)}</p>`:q.tf?'<p class="lead" lang="en">Decide whether the statement is true or false.</p>':''}
@@ -1393,7 +1493,7 @@ function results(r){
  return `<div class="wrap page"><div class="res"><section><h1>${r.expired?'انتهى الوقت':'النتيجة'}</h1><p class="sub">${nameOf(r)}، ${when(r.end)}</p>
  <p class="score" aria-label="${mark(scoreOf(r))} من ${mark(maxOf(r))}">${mark(scoreOf(r))}<small>/ ${mark(maxOf(r))}</small></p><div class="facts">${facts.map(f=>`<p>${f}</p>`).join('')}</div>
  <div class="acts">${miss?`<a class="btn main" href="#r/${r.id}/miss/0">${miss===1?'راجع السؤال الذي فاتك':miss===2?'راجع السؤالين اللذين فاتاك':`راجع ${questions(miss)} فاتتك`}</a><button class="btn line" data-a="retry" data-v="${r.id}">${miss===1?'حلّه':'حلّها'} من جديد</button>`:''}
- ${r.kind==='practice'?`<button class="btn ${miss?'line':'main'}" data-a="again" data-v="${r.id}">جلسة أخرى بنفس الإعداد</button>`:`<a class="btn ${miss?'line':'main'}" href="#exam">اختبار آخر</a>`}</div></section>
+ ${r.kind==='practice'?`<button class="btn ${miss?'line':'main'}" data-a="again" data-v="${r.id}">جلسة أخرى بنفس الإعداد</button>`:`<a class="btn ${miss?'line':'main'}" href="#${isFinal(r)?'final':'exam'}">${isFinal(r)?'محاكاة أخرى':'اختبار آخر'}</a>`}</div></section>
  <section><h2>حسب الموضوع</h2><ul class="bars">${byTopic(r).map(t=>`<li><div class="lab"><span>${t.name}</span><b class="num">${t.right} من ${t.total}</b></div><div class="bar"><i style="width:${100*t.right/t.total}%"></i>${before?.[t.sec]!=null?`<u style="inset-inline-start:${100*before[t.sec]}%"></u>`:''}</div></li>`).join('')}</ul>${prev?'<p class="sub" style="margin-top:12px">الخط الداكن: نسبتك في اختبارك السابق.</p>':''}</section></div>
  <section class="block"><h2>كل الأسئلة</h2><div class="grid">${r.ids.map((id,i)=>{const a=r.ans[id];return `<button data-a="see" data-v="${i}" class="${a==null?'':a===0?'ok':'no'} ${r.flags.includes(id)?'fl':''}" aria-label="السؤال ${i+1}، ${a==null?'بلا إجابة':a===0?'صحيح':'خطأ'}">${i+1}</button>`}).join('')}</div>${r.flags.length?`<a class="btn quiet more" href="#r/${r.id}/flag/0">راجع ما علّمته (${r.flags.length})</a>`:''}</section></div>`
 }
@@ -1477,6 +1577,7 @@ const ACT={
  startForm(){db.prefs[db.course]=structuredClone(form);begin(db.course,{...form},plan.ids)},
  round(){newRound(db.course,form.topics);save();redraw(practice);toast('أُتيحت الأسئلة من جديد')},
  exHalf:v=>setExam(()=>exam.half=!!v),exForm:v=>setExam(()=>exam.form=+v),exTimed:()=>setExam(()=>exam.timed=!exam.timed,false),
+ finTimed(){final.timed=!final.timed;redraw(finalPage)},startFinal(){begin(FINAL.c,{kind:'exam',form:FINAL_FORM,timed:final.timed},final.ids)},
  startExam(){begin(db.course,{kind:'exam',...exam},exam.ids)},
  pick:v=>pick(+v),step:v=>jump((review?review.i:run.i)+ +v),jump:v=>jump(+v),
  jumpId(v){const i=(review?review.ids:run.ids).indexOf(v);if(i>=0)jump(i)},
